@@ -1,3 +1,13 @@
+
+## Our Philosophy
+
+  - Consistency: Handlers should look the same regardless of the framework.
+
+  - Performance: Abstractions must not come at the cost of excessive memory allocations.
+
+  - Simplicity: Leverage the power of net/http without its verbosity.
+
+
 ## The Request Lifecycle
 
 Transwarp acts as a transparent layer. When a request hits your server:
