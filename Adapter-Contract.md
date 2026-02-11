@@ -2,7 +2,7 @@ To ensure all adapters behave identically, they must pass the Transwarp Contract
 
 ### Required Interfaces
 
-Any new adapter must implement the RouterAdapter interface:
+Any new adapter must implement the [Router](https://github.com/iaconlabs/transwarp/blob/master/router/router.go#L29) interface:
 
   - Group(prefix string) RouterAdapter: For hierarchical routing.
 
