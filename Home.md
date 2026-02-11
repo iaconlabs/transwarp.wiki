@@ -13,4 +13,12 @@ Our Philosophy
 
 ### Index
 
-[1 Core Arquitecture](https://github.com/iaconlabs/transwarp/wiki/Core-Architecture)
+[Core Arquitecture](https://github.com/iaconlabs/transwarp/wiki/Core-Architecture)
+
+[Adapter Contract](https://github.com/iaconlabs/transwarp/wiki/Adapter-Contract)
+
+[Validation Guide](https://github.com/iaconlabs/transwarp/wiki/Validation-Guide)
+
+[Benchmarks](https://github.com/iaconlabs/transwarp/wiki/Benchmarks)
+
+
