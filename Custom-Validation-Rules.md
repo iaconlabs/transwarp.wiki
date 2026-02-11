@@ -11,7 +11,8 @@ Transwarp provides a shared validation engine that you can extend with your own 
 
 ### 1. Registering a Custom Tag
 
-To add a new validation rule, you must access the shared validator instance using middleware.GetValidator() and register a function before starting your server.
+To add a new validation rule, you must access the shared validator instance using `middleware.GetValidator()` and register a function before starting your server.
+
 Example: SKU Format Validator
 
 Imagine your business requires all SKUs to start with *TW-*
