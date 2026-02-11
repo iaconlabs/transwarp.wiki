@@ -1,6 +1,6 @@
 ## Overview
 
-Transwarp provides a shared validation engine that you can extend with your own logic. This is essential for rules that go beyond simple format checks, such as:
+Transwarp provides a validation engine that you can extend with your own logic. This is essential for rules that go beyond simple format checks, such as:
 
   - Checking if a string starts with a specific prefix.
 
