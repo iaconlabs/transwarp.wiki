@@ -51,13 +51,10 @@ type ProductDTO struct {
 
 ### 3. Handling Validation Errors
 
-When a custom validation fails, Transwarp's middleware.Validate will automatically return a 422 Unprocessable Entity.
+When a custom validation fails, Transwarp's middleware.Validate will automatically return a `422 Unprocessable Entity`.
 
-By default, the message will be:
-"Validation failed on rule: sku_format"
-Customizing the Error Message
+By default, the message will be: `"Validation failed on rule: sku_format"`
 
-To make messages more user-friendly, you can customize the createMsgForTag function in your local middleware/validator.go or handle the translation via the validator engine's i18n features.
 
 
 ### 4. 💡 Advanced: Accessing Other Fields
