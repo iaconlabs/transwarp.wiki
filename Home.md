@@ -21,6 +21,8 @@ Our Philosophy
 
 [Custom Validation Rules](https://github.com/iaconlabs/transwarp/wiki/Custom-Validation-Rules)
 
+[Advanced Validation Example](https://github.com/iaconlabs/transwarp/wiki/Advanced-Validation-Example)
+
 [Benchmarks](https://github.com/iaconlabs/transwarp/wiki/Benchmarks)
 
 
