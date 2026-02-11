@@ -1,4 +1,4 @@
-1. Robust API Versioning & Middleware Injection
+### 1. Robust API Versioning & Middleware Injection
 
 In large projects, you need to manage API versions and selectively enforce security. This example shows how to use hierarchical Route Groups with specific middleware.
 
@@ -25,7 +25,7 @@ func SetupAdminRoutes(adp router.RouterAdapter) {
 ```
 
 
-2. Hybrid Validation with Custom Logic
+### 2. Hybrid Validation with Custom Logic
 
 This example demonstrates how Transwarp's Hybrid Validation Engine handles complex structures that depend on URL parameters and JSON body simultaneously.
 
@@ -47,7 +47,7 @@ func handleUpdate(w http.ResponseWriter, r *http.Request) {
 }
 ```
 
-3. Graceful Shutdown in Microservices
+### 3. Graceful Shutdown in Microservices
 
 
 Shows how to integrate the Transwarp server into a microservices environment with system signals for a clean shutdown, avoiding truncated requests.
