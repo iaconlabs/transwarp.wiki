@@ -19,6 +19,8 @@ Our Philosophy
 
 [Validation Guide](https://github.com/iaconlabs/transwarp/wiki/Validation-Guide)
 
+[Custom Validation Rules](https://github.com/iaconlabs/transwarp/wiki/Custom-Validation-Rules)
+
 [Benchmarks](https://github.com/iaconlabs/transwarp/wiki/Benchmarks)
 
 
